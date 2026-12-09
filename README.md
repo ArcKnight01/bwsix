@@ -17,7 +17,6 @@
 - [File Structure](#file-structure)
 - [Key Files](#key-files)
 - [References](#references)
-- [Notes](#notes)
 
 ## Overview
 **bwsix** contains Python notebooks and modules used to develop the navigation block for the MIT BWSI AUV Challenge. It was part of the edX course curriculum, focusing on topics such as object‑oriented programming, virtual AUV simulation, rudder control, buoy field simulation and sensor modelling.  Although originally used to prototype navigation algorithms, the final Sinkers vehicle uses an updated codebase; this repo remains for documentation purposes.
@@ -106,11 +105,3 @@ The `navigation_block` directory contains numbered folders corresponding to week
 ## References
 
 - [Sinkers](https://github.com/ArcKnight01/Sinkers): Main AUV flight software and hardware interface repository.
-
-## Notes
-
-- `lab8/` is a separate, untracked git clone of a third-party repository and is not part of this repository.
-
-## Notes
-
-- The README from before the coding-standards reformat is kept as [`README_OLD.md`](README_OLD.md).
